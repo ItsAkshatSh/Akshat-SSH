@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-22T11:34:06.809Z",
+  "refreshedAt": "2026-11-29T12:04:05.159Z",
   "projects": [
     {
       "id": "BatHunt",
@@ -94,6 +94,21 @@
       "accent": 2
     },
     {
+      "id": "OutPassSys",
+      "title": "OutPassSys",
+      "subtitle": "JavaScript project",
+      "date": "Nov 2026",
+      "link": "https://github.com/ItsAkshatSh/OutPassSys",
+      "stack": [
+        "JavaScript"
+      ],
+      "desc": "A project from my public GitHub archive.",
+      "banner": "/images/projects/outpasssys.png",
+      "artworkFallback": true,
+      "mark": "OU",
+      "accent": 0
+    },
+    {
       "id": "hisabipocket",
       "title": "hisabipocket",
       "subtitle": "Your budgeting/expense companion, to help you make budgeting fun",
@@ -103,24 +118,9 @@
         "Dart"
       ],
       "desc": "Log expenses by voice, scan receipts, and let an AI companion help you make sense of where your money goes.",
-      "banner": "/images/projects/hisabipocket.png",
+      "banner": "https://opengraph.githubassets.com/1/ItsAkshatSh/hisabipocket",
       "artworkFallback": true,
       "mark": "HI",
-      "accent": 0
-    },
-    {
-      "id": "Vision",
-      "title": "Vision",
-      "subtitle": "THE iphone duo animation but on android phones",
-      "date": "Sep 2026",
-      "link": "https://github.com/ItsAkshatSh/Vision",
-      "stack": [
-        "Kotlin"
-      ],
-      "desc": "THE iphone duo animation but on android phones",
-      "banner": "/images/projects/vision.png",
-      "artworkFallback": true,
-      "mark": "VI",
       "accent": 1
     }
   ]
