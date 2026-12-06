@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-29T12:04:05.159Z",
+  "refreshedAt": "2026-12-06T12:03:28.561Z",
   "projects": [
     {
       "id": "BatHunt",
@@ -118,7 +118,7 @@
         "Dart"
       ],
       "desc": "Log expenses by voice, scan receipts, and let an AI companion help you make sense of where your money goes.",
-      "banner": "https://opengraph.githubassets.com/1/ItsAkshatSh/hisabipocket",
+      "banner": "/images/projects/hisabipocket.png",
       "artworkFallback": true,
       "mark": "HI",
       "accent": 1
