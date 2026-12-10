@@ -1,1 +1,1 @@
-<img src="https://www.akshaaaat.xyz/github.gif?v=1796922111093" alt="GitHub profile" />
+<img src="https://www.akshaaaat.xyz/github.gif?v=1796925698049" alt="GitHub profile" />
