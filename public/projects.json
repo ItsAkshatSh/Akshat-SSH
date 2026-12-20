@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-13T17:54:39.336Z",
+  "refreshedAt": "2026-12-20T09:29:21.408Z",
   "projects": [
     {
       "id": "BatHunt",
@@ -45,6 +45,19 @@
       "accent": 2
     },
     {
+      "id": "DoomsDeck",
+      "title": "DoomsDeck",
+      "subtitle": "Made for Day 3 of Advent of code. Cyberdeck but DOOM themed. yo what's with me and doom",
+      "date": "Dec 2026",
+      "link": "https://github.com/ItsAkshatSh/DoomsDeck",
+      "stack": [],
+      "desc": "Doom's Deck DoomDeck is a small handheld PCB deck built around a Raspberry Pi Pico W, with a 0.",
+      "banner": "/images/projects/doomsdeck.png",
+      "artworkFallback": false,
+      "mark": "DO",
+      "accent": 0
+    },
+    {
       "id": "Glyph",
       "title": "Glyph",
       "subtitle": "A NFC card but with an EINK display and three Cherry MX switches!",
@@ -57,7 +70,7 @@
       "banner": "/images/projects/glyph.gif",
       "artworkFallback": false,
       "mark": "GL",
-      "accent": 0
+      "accent": 1
     },
     {
       "id": "iPlayer",
@@ -76,7 +89,7 @@
       "banner": "/images/projects/iplayer.png",
       "artworkFallback": false,
       "mark": "IP",
-      "accent": 1
+      "accent": 2
     },
     {
       "id": "keytop",
@@ -91,36 +104,21 @@
       "banner": "/images/projects/keytop.png",
       "artworkFallback": false,
       "mark": "KE",
-      "accent": 2
-    },
-    {
-      "id": "OutPassSys",
-      "title": "OutPassSys",
-      "subtitle": "JavaScript project",
-      "date": "Nov 2026",
-      "link": "https://github.com/ItsAkshatSh/OutPassSys",
-      "stack": [
-        "JavaScript"
-      ],
-      "desc": "A project from my public GitHub archive.",
-      "banner": "/images/projects/outpasssys.png",
-      "artworkFallback": true,
-      "mark": "OU",
       "accent": 0
     },
     {
-      "id": "hisabipocket",
-      "title": "hisabipocket",
-      "subtitle": "Your budgeting/expense companion, to help you make budgeting fun",
-      "date": "Oct 2026",
-      "link": "https://github.com/ItsAkshatSh/hisabipocket",
+      "id": "ViewFinder",
+      "title": "ViewFinder",
+      "subtitle": "Made for Day 5 of advent of code! Pictures I took around the world in a three.js world",
+      "date": "Dec 2026",
+      "link": "https://github.com/ItsAkshatSh/ViewFinder",
       "stack": [
-        "Dart"
+        "CSS"
       ],
-      "desc": "Log expenses by voice, scan receipts, and let an AI companion help you make sense of where your money goes.",
-      "banner": "/images/projects/hisabipocket.png",
+      "desc": "Made for Day 5 of advent of code! Pictures I took around the world in a three.js world",
+      "banner": "/images/projects/viewfinder.png",
       "artworkFallback": true,
-      "mark": "HI",
+      "mark": "VI",
       "accent": 1
     }
   ]
